@@ -15,4 +15,4 @@ Welcome to the CFD-Navier-Stokes wiki!
    * Point Jacobi
    * Gauss-Seidel with SOR
 5. Lid-Driven Cavity Flow, Streamfunction-Vorticity formulation
-   * Wall and inlet/outlet. Streamfunction BCs.
+   * Wall and inlet/outlet streamfunction BCs.

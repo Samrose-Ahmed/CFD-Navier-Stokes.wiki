@@ -1,4 +1,3 @@
-Welcome to the CFD-Navier-Stokes wiki!
 1. Fluid Flow between moving and stationary plate (1D parabolic diffusion equation)
    * Forward Time Central Space (FTCS) explicit
    * FTCS Implicit (Laasonen)
